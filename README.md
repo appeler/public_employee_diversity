@@ -15,3 +15,14 @@ For underlying data on public employee salaries, see [here](https://github.com/p
 ### Authors
 
 Seung Lee and Gaurav Sood
+
+<!-- adjacent:start -->
+
+## 🔗 Adjacent Repositories
+
+- [appeler/namesex](https://github.com/appeler/namesex) — ML name sex
+- [appeler/ethnicolor](https://github.com/appeler/ethnicolor) — Race and Ethnicity based on name using data from census, voter reg. files, etc.
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
